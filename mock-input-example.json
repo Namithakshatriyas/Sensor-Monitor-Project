@@ -1,0 +1,26 @@
+[
+  {
+    "sample_id": "SAMPLE-0001",
+    "timestamp": "2026-01-01T08:00:00Z",
+    "sensor": "voltage",
+    "value": 42,
+    "threshold": 60,
+    "status": "open"
+  },
+  {
+    "sample_id": "SAMPLE-0002",
+    "timestamp": "2026-01-01T09:00:00Z",
+    "sensor": "current",
+    "value": 14,
+    "threshold": 57,
+    "status": "open"
+  },
+  {
+    "sample_id": "SAMPLE-0003",
+    "timestamp": "2026-01-01T10:00:00Z",
+    "sensor": "temperature",
+    "value": 71,
+    "threshold": 56,
+    "status": "pending"
+  }
+]
